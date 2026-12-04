@@ -5,6 +5,7 @@ environment (`develop` → dev, `test` → test, `main` → prod). Each change b
 `develop`; "on test" and "on main" show whether it has been promoted there. Newest first; update this file
 in the PR that promotes changes.
 
+- 2026-11-14 · Docs: MVP 2 closed (#13) (on test, on main)
 - 2026-11-14 · fix: the signed-in website journey sends the Access token too (#10) (on test, on main)
 - 2026-11-14 · feat: website tests reach the team-only dev and test sites (#9) (on test, on main)
 - 2026-11-14 · Docs: only README.md, LINKS.md and RELEASES.md (#8) (on test, on main)
